@@ -13,7 +13,7 @@
 - 🌱 Currently learning Java, Python, Data Structures & Algorithms
 - 🤖 Interested in AI, IoT and Web Development
 - 💡 Love building innovative software projects
-- 📫 Email: YOUR_EMAIL
+- 📫 Email: k1310komal@gmail.com
 
 ---
 
